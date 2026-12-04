@@ -14,7 +14,7 @@ X-PUBLISHED-TTL:PT1H
 BEGIN:VEVENT
 UID:1527@eurovisioncalendar
 SUMMARY:Eurovision 2027: Host city announcement
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20260813T080000Z
 DTEND:20260813T080000Z
 DESCRIPTION:📅 More info about this event: https://eurovisionworld.com/esc/e
@@ -37,7 +37,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1563@eurovisioncalendar
 SUMMARY:🇦🇱 Albania | Artists for Festivali i Këngës announced
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261009T173000Z
 DTEND:20261009T173000Z
 DESCRIPTION:📅 More info about this event: https://eurovisionworld.com/esc/a
@@ -62,7 +62,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1561@eurovisioncalendar
 SUMMARY:🇪🇪 Estonia | Artists for Eesti Laul announced
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261022T160000Z
 DTEND:20261022T160000Z
 DESCRIPTION:📅 More info about this event: https://eurovisionworld.com/esc/e
@@ -86,7 +86,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1517@eurovisioncalendar
 SUMMARY:Junior Eurovision 2026
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261024T190000Z
 DTEND:20261024T190000Z
 DESCRIPTION:📅 More info about this event: https://eurovisionworld.com/esc/a
@@ -109,7 +109,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1547@eurovisioncalendar
 SUMMARY:🇨🇦 Canada | Artists for Canada's Choice announced
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261027T190000Z
 DTEND:20261027T190000Z
 DESCRIPTION:📅 More info about this event: https://eurovisionworld.com/esc/a
@@ -132,7 +132,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1569@eurovisioncalendar
 SUMMARY:Countries for Eurovision 2027 announced
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261028T090000Z
 DTEND:20261028T090000Z
 DESCRIPTION:📅 More info about this event: https://eurovisionworld.com/esc/c
@@ -155,7 +155,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1571@eurovisioncalendar
 SUMMARY:🇨🇾 Cyprus | Artist announcement
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261104T073000Z
 DTEND:20261104T073000Z
 DESCRIPTION:📅 More info about this event: https://eurovisionworld.com/esc/c
@@ -174,7 +174,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1516@eurovisioncalendar
 SUMMARY:Eurovision Asia 2026
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261114T133000Z
 DTEND:20261114T133000Z
 DESCRIPTION:📅 More info about this event: https://eurovisionworld.com/esc/p
@@ -195,7 +195,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1567@eurovisioncalendar
 SUMMARY:🇱🇺 Luxembourg | Artists for Luxembourg Song Contest announced
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261117T213000Z
 DTEND:20261117T213000Z
 DESCRIPTION:📅 More info about this event: https://eurovisionworld.com/esc/a
@@ -220,7 +220,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1535@eurovisioncalendar
 SUMMARY:🇱🇻 Latvia | Artists & songs for Supernova announced
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261120T063000Z
 DTEND:20261120T063000Z
 DESCRIPTION:📅 More info about this event: https://eurovisionworld.com/esc/l
@@ -244,7 +244,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1562@eurovisioncalendar
 SUMMARY:🇪🇪 Estonia | Songs for Eesti Laul released
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261127T180000Z
 DTEND:20261127T180000Z
 DESCRIPTION:📅 More info about this event: https://eurovisionworld.com/esc/e
@@ -268,7 +268,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1581@eurovisioncalendar
 SUMMARY:🇸🇪 Sweden | Artists for Melodifestivalen announced
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261201T100000Z
 DTEND:20261201T100000Z
 DESCRIPTION:📅 More info about this event: https://eurovisionworld.com/esc/s
@@ -292,30 +292,31 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1582@eurovisioncalendar
 SUMMARY:🇬🇧 United Kingdom | Artist announcement
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261202T170000Z
 DTEND:20261202T170000Z
-DESCRIPTION:📺 Watch through the broadcaster's official channel(s):\nRgW59Qc
-	RXsQ\n\n📅 More info about this event: https://eurovisionworld.com/esc/unit
-	ed-kingdom-kamille-to-eurovision-2027
+DESCRIPTION:📅 More info about this event: https://eurovisionworld.com/esc/u
+	nited-kingdom-kamille-to-eurovision-2027\nℹ️ More info about this show: htt
+	ps://eurovisionworld.com/eurovision/2027/united-kingdom
 URL:https://eurovisionworld.com/esc/united-kingdom-kamille-to-eurovision-20
 	27
 LOCATION:United Kingdom
-CATEGORIES:Eurovision,National Final,Semi-final
+CATEGORIES:Eurovision
 X-MICROSOFT-CDO-BUSYSTATUS:FREE
 TRANSP:TRANSPARENT
 CLASS:PUBLIC
-X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><p>📺 Watch through 
-	the broadcaster's official channel(s):<br><a href="RgW59QcRXsQ" target="_b
-	lank">RgW59QcRXsQ</a><br><br>📅 More info about this event: <a href="https:
-	//eurovisionworld.com/esc/united-kingdom-kamille-to-eurovision-2027" targe
-	t="_blank">https://eurovisionworld.com/esc/united-kingdom-kamille-to-eurov
-	ision-2027</a></p></body></html>
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><p>📅 More info abou
+	t this event: <a href="https://eurovisionworld.com/esc/united-kingdom-kami
+	lle-to-eurovision-2027" target="_blank">https://eurovisionworld.com/esc/un
+	ited-kingdom-kamille-to-eurovision-2027</a><br>ℹ️ More info about this show
+	: <a href="https://eurovisionworld.com/eurovision/2027/united-kingdom" tar
+	get="_blank">https://eurovisionworld.com/eurovision/2027/united-kingdom</a
+	></p></body></html>
 END:VEVENT
 BEGIN:VEVENT
 UID:1540@eurovisioncalendar
 SUMMARY:🇨🇦 Canada | Artist announcement
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261206T200000Z
 DTEND:20261206T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\nℹ️ More info a
@@ -334,7 +335,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1575@eurovisioncalendar
 SUMMARY:🇮🇹 Italy | Artists for Sanremo 2027 announced
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261211T203000Z
 DTEND:20261211T203000Z
 DESCRIPTION:📺 Watch through the broadcaster's official channel(s):\nhttps:/
@@ -361,13 +362,15 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1564@eurovisioncalendar
 SUMMARY:🇦🇱 Albania | Festivali i Këngës - Night 1
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261217T200000Z
 DTEND:20261217T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
 	gh the broadcaster's official channel(s):\nhttps://www.youtube.com/@RadioT
-	elevizioniShqiptar/streams\n\nℹ️ More info about this show: https://eurovis
-	ionworld.com/national/albania/festivali-i-kenges-65-2027#night-1
+	elevizioniShqiptar/streams\nhttps://apps.apple.com/app/rtsh-tani/id6803853
+	740\nhttps://play.google.com/store/apps/details?id=al.rtsh.tani\n\nℹ️ More 
+	info about this show: https://eurovisionworld.com/national/albania/festiva
+	li-i-kenges-65-2027#night-1
 URL:https://eurovisionworld.com/national/albania/festivali-i-kenges-65-2027
 	#night-1
 LOCATION:Albania
@@ -379,21 +382,27 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><p><b>⚠️ WARNING</b>
 	: This event's start time is unknown!<br><br>📺 Watch through the broadcast
 	er's official channel(s):<br><a href="https://www.youtube.com/@RadioTelevi
 	zioniShqiptar/streams" target="_blank">https://www.youtube.com/@RadioTelev
-	izioniShqiptar/streams</a><br><br>ℹ️ More info about this show: <a href="ht
-	tps://eurovisionworld.com/national/albania/festivali-i-kenges-65-2027#nigh
-	t-1" target="_blank">https://eurovisionworld.com/national/albania/festival
-	i-i-kenges-65-2027#night-1</a></p></body></html>
+	izioniShqiptar/streams</a><br><a href="https://apps.apple.com/app/rtsh-tan
+	i/id6803853740" target="_blank">https://apps.apple.com/app/rtsh-tani/id680
+	3853740</a><br><a href="https://play.google.com/store/apps/details?id=al.r
+	tsh.tani" target="_blank">https://play.google.com/store/apps/details?id=al
+	.rtsh.tani</a><br><br>ℹ️ More info about this show: <a href="https://eurovi
+	sionworld.com/national/albania/festivali-i-kenges-65-2027#night-1" target=
+	"_blank">https://eurovisionworld.com/national/albania/festivali-i-kenges-6
+	5-2027#night-1</a></p></body></html>
 END:VEVENT
 BEGIN:VEVENT
 UID:1565@eurovisioncalendar
 SUMMARY:🇦🇱 Albania | Festivali i Këngës - Night 2
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261218T200000Z
 DTEND:20261218T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
 	gh the broadcaster's official channel(s):\nhttps://www.youtube.com/@RadioT
-	elevizioniShqiptar/streams\n\nℹ️ More info about this show: https://eurovis
-	ionworld.com/national/albania/festivali-i-kenges-65-2027#night-2
+	elevizioniShqiptar/streams\nhttps://apps.apple.com/app/rtsh-tani/id6803853
+	740\nhttps://play.google.com/store/apps/details?id=al.rtsh.tani\n\nℹ️ More 
+	info about this show: https://eurovisionworld.com/national/albania/festiva
+	li-i-kenges-65-2027#night-2
 URL:https://eurovisionworld.com/national/albania/festivali-i-kenges-65-2027
 	#night-2
 LOCATION:Albania
@@ -405,21 +414,27 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><p><b>⚠️ WARNING</b>
 	: This event's start time is unknown!<br><br>📺 Watch through the broadcast
 	er's official channel(s):<br><a href="https://www.youtube.com/@RadioTelevi
 	zioniShqiptar/streams" target="_blank">https://www.youtube.com/@RadioTelev
-	izioniShqiptar/streams</a><br><br>ℹ️ More info about this show: <a href="ht
-	tps://eurovisionworld.com/national/albania/festivali-i-kenges-65-2027#nigh
-	t-2" target="_blank">https://eurovisionworld.com/national/albania/festival
-	i-i-kenges-65-2027#night-2</a></p></body></html>
+	izioniShqiptar/streams</a><br><a href="https://apps.apple.com/app/rtsh-tan
+	i/id6803853740" target="_blank">https://apps.apple.com/app/rtsh-tani/id680
+	3853740</a><br><a href="https://play.google.com/store/apps/details?id=al.r
+	tsh.tani" target="_blank">https://play.google.com/store/apps/details?id=al
+	.rtsh.tani</a><br><br>ℹ️ More info about this show: <a href="https://eurovi
+	sionworld.com/national/albania/festivali-i-kenges-65-2027#night-2" target=
+	"_blank">https://eurovisionworld.com/national/albania/festivali-i-kenges-6
+	5-2027#night-2</a></p></body></html>
 END:VEVENT
 BEGIN:VEVENT
 UID:1566@eurovisioncalendar
 SUMMARY:🇦🇱 Albania | Festivali i Këngës - Night 3
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261219T200000Z
 DTEND:20261219T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
 	gh the broadcaster's official channel(s):\nhttps://www.youtube.com/@RadioT
-	elevizioniShqiptar/streams\n\nℹ️ More info about this show: https://eurovis
-	ionworld.com/national/albania/festivali-i-kenges-65-2027#night-3
+	elevizioniShqiptar/streams\nhttps://apps.apple.com/app/rtsh-tani/id6803853
+	740\nhttps://play.google.com/store/apps/details?id=al.rtsh.tani\n\nℹ️ More 
+	info about this show: https://eurovisionworld.com/national/albania/festiva
+	li-i-kenges-65-2027#night-3
 URL:https://eurovisionworld.com/national/albania/festivali-i-kenges-65-2027
 	#night-3
 LOCATION:Albania
@@ -431,21 +446,26 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><p><b>⚠️ WARNING</b>
 	: This event's start time is unknown!<br><br>📺 Watch through the broadcast
 	er's official channel(s):<br><a href="https://www.youtube.com/@RadioTelevi
 	zioniShqiptar/streams" target="_blank">https://www.youtube.com/@RadioTelev
-	izioniShqiptar/streams</a><br><br>ℹ️ More info about this show: <a href="ht
-	tps://eurovisionworld.com/national/albania/festivali-i-kenges-65-2027#nigh
-	t-3" target="_blank">https://eurovisionworld.com/national/albania/festival
-	i-i-kenges-65-2027#night-3</a></p></body></html>
+	izioniShqiptar/streams</a><br><a href="https://apps.apple.com/app/rtsh-tan
+	i/id6803853740" target="_blank">https://apps.apple.com/app/rtsh-tani/id680
+	3853740</a><br><a href="https://play.google.com/store/apps/details?id=al.r
+	tsh.tani" target="_blank">https://play.google.com/store/apps/details?id=al
+	.rtsh.tani</a><br><br>ℹ️ More info about this show: <a href="https://eurovi
+	sionworld.com/national/albania/festivali-i-kenges-65-2027#night-3" target=
+	"_blank">https://eurovisionworld.com/national/albania/festivali-i-kenges-6
+	5-2027#night-3</a></p></body></html>
 END:VEVENT
 BEGIN:VEVENT
 UID:1537@eurovisioncalendar
 SUMMARY:🇦🇱 Albania | Festivali i Këngës #65 (FINAL)
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20261220T200000Z
 DTEND:20261220T200000Z
 DESCRIPTION:📺 Watch through the broadcaster's official channel(s):\nhttps:/
-	/www.youtube.com/@RadioTelevizioniShqiptar/streams\n\nℹ️ More info about th
-	is show: https://eurovisionworld.com/national/albania/festivali-i-kenges-6
-	5-2027#final
+	/www.youtube.com/@RadioTelevizioniShqiptar/streams\nhttps://apps.apple.com
+	/app/rtsh-tani/id6803853740\nhttps://play.google.com/store/apps/details?id
+	=al.rtsh.tani\n\nℹ️ More info about this show: https://eurovisionworld.com/
+	national/albania/festivali-i-kenges-65-2027#final
 URL:https://eurovisionworld.com/national/albania/festivali-i-kenges-65-2027
 	#final
 LOCATION:Albania
@@ -456,15 +476,19 @@ CLASS:PUBLIC
 X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><p>📺 Watch through 
 	the broadcaster's official channel(s):<br><a href="https://www.youtube.com
 	/@RadioTelevizioniShqiptar/streams" target="_blank">https://www.youtube.co
-	m/@RadioTelevizioniShqiptar/streams</a><br><br>ℹ️ More info about this show
-	: <a href="https://eurovisionworld.com/national/albania/festivali-i-kenges
-	-65-2027#final" target="_blank">https://eurovisionworld.com/national/alban
-	ia/festivali-i-kenges-65-2027#final</a></p></body></html>
+	m/@RadioTelevizioniShqiptar/streams</a><br><a href="https://apps.apple.com
+	/app/rtsh-tani/id6803853740" target="_blank">https://apps.apple.com/app/rt
+	sh-tani/id6803853740</a><br><a href="https://play.google.com/store/apps/de
+	tails?id=al.rtsh.tani" target="_blank">https://play.google.com/store/apps/
+	details?id=al.rtsh.tani</a><br><br>ℹ️ More info about this show: <a href="h
+	ttps://eurovisionworld.com/national/albania/festivali-i-kenges-65-2027#fin
+	al" target="_blank">https://eurovisionworld.com/national/albania/festivali
+	-i-kenges-65-2027#final</a></p></body></html>
 END:VEVENT
 BEGIN:VEVENT
 UID:1578@eurovisioncalendar
 SUMMARY:🇲🇹 Malta | Artists for MESC announced
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270104T200000Z
 DTEND:20270104T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\nℹ️ More info a
@@ -484,7 +508,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1560@eurovisioncalendar
 SUMMARY:🇫🇮 Finland | Artists for UMK announced
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270113T180000Z
 DTEND:20270113T180000Z
 DESCRIPTION:📺 Watch through the broadcaster's official channel(s):\nhttps:/
@@ -512,7 +536,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1580@eurovisioncalendar
 SUMMARY:🇳🇴 Norway | Artists for MGP announced
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270115T200000Z
 DTEND:20270115T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\nℹ️ More info a
@@ -531,9 +555,30 @@ X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><p><b>⚠️ WARNING</b>
 	d-prix-2027</a></p></body></html>
 END:VEVENT
 BEGIN:VEVENT
+UID:1583@eurovisioncalendar
+SUMMARY:🇩🇰 Denmark | Artists & songs for Melodi Grand Prix announced
+DTSTAMP:20261204T004924Z
+DTSTART:20270121T200000Z
+DTEND:20270121T200000Z
+DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\nℹ️ More info a
+	bout this show: https://eurovisionworld.com/national/denmark/melodi-grand-
+	prix-2027
+URL:https://eurovisionworld.com/national/denmark/melodi-grand-prix-2027
+LOCATION:Denmark
+CATEGORIES:Eurovision
+X-MICROSOFT-CDO-BUSYSTATUS:FREE
+TRANSP:TRANSPARENT
+CLASS:PUBLIC
+X-ALT-DESC;FMTTYPE=text/html:<!DOCTYPE html><html><body><p><b>⚠️ WARNING</b>
+	: This event's start time is unknown!<br><br>ℹ️ More info about this show: 
+	<a href="https://eurovisionworld.com/national/denmark/melodi-grand-prix-20
+	27" target="_blank">https://eurovisionworld.com/national/denmark/melodi-gr
+	and-prix-2027</a></p></body></html>
+END:VEVENT
+BEGIN:VEVENT
 UID:1577@eurovisioncalendar
 SUMMARY:🇲🇹 Malta | MESC Semi-final
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270129T200000Z
 DTEND:20270129T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -557,7 +602,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1548@eurovisioncalendar
 SUMMARY:🇪🇪 Estonia | Eesti Laul 2027 (FINAL)
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270130T200000Z
 DTEND:20270130T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -585,7 +630,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1529@eurovisioncalendar
 SUMMARY:🇱🇺 Luxembourg | Luxembourg Song Contest 2027 (FINAL)
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270130T200000Z
 DTEND:20270130T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -610,7 +655,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1538@eurovisioncalendar
 SUMMARY:🇲🇹 Malta | MESC 2027 (FINAL)
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270130T200000Z
 DTEND:20270130T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -634,7 +679,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1576@eurovisioncalendar
 SUMMARY:🇲🇩 Moldova | Selecția Națională 2027 (FINAL)
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270130T200000Z
 DTEND:20270130T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -659,7 +704,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1534@eurovisioncalendar
 SUMMARY:🇱🇻 Latvia | Supernova 2027 (FINAL)
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270206T190000Z
 DTEND:20270206T190000Z
 DESCRIPTION:📺 Watch through the broadcaster's official channel(s):\nhttps:/
@@ -687,7 +732,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1542@eurovisioncalendar
 SUMMARY:🇸🇪 Sweden | Melodifestivalen Heat 1
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270206T190000Z
 DTEND:20270206T190000Z
 DESCRIPTION:📺 Watch through the broadcaster's official channel(s):\nhttps:/
@@ -717,7 +762,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1572@eurovisioncalendar
 SUMMARY:🇨🇾 Cyprus | Cyprus selects song
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270206T200000Z
 DTEND:20270206T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\nℹ️ More info a
@@ -736,7 +781,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1557@eurovisioncalendar
 SUMMARY:🇬🇷 Greece | Sing for Greece Semi-final 1
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270209T200000Z
 DTEND:20270209T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -768,7 +813,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1558@eurovisioncalendar
 SUMMARY:🇬🇷 Greece | Sing for Greece Semi-final 2
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270211T200000Z
 DTEND:20270211T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -800,7 +845,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1513@eurovisioncalendar
 SUMMARY:🇩🇰 Denmark | Melodi Grand Prix 2027 (FINAL)
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270213T190000Z
 DTEND:20270213T190000Z
 DESCRIPTION:📺 Watch through the broadcaster's official channel(s):\nhttps:/
@@ -828,7 +873,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1543@eurovisioncalendar
 SUMMARY:🇸🇪 Sweden | Melodifestivalen Heat 2
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270213T190000Z
 DTEND:20270213T190000Z
 DESCRIPTION:📺 Watch through the broadcaster's official channel(s):\nhttps:/
@@ -858,7 +903,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1528@eurovisioncalendar
 SUMMARY:🇬🇷 Greece | Sing for Greece 2027 (FINAL)
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270213T200000Z
 DTEND:20270213T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -889,7 +934,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1530@eurovisioncalendar
 SUMMARY:🇳🇴 Norway | Melodi Grand Prix 2027 (FINAL)
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270213T200000Z
 DTEND:20270213T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -918,7 +963,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1522@eurovisioncalendar
 SUMMARY:🇮🇹 Italy | Sanremo Night 1
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270216T200000Z
 DTEND:20270216T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -947,7 +992,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1523@eurovisioncalendar
 SUMMARY:🇮🇹 Italy | Sanremo Night 2
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270217T200000Z
 DTEND:20270217T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -976,7 +1021,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1524@eurovisioncalendar
 SUMMARY:🇮🇹 Italy | Sanremo Cover Night
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270218T200000Z
 DTEND:20270218T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -1005,7 +1050,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1525@eurovisioncalendar
 SUMMARY:🇮🇹 Italy | Sanremo Eurovision Night (FINAL)
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270219T200000Z
 DTEND:20270219T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -1034,7 +1079,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1521@eurovisioncalendar
 SUMMARY:🇫🇮 Finland | Uuden Musiikin Kilpailu 2027 (FINAL)
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270220T190000Z
 DTEND:20270220T190000Z
 DESCRIPTION:📺 Watch through the broadcaster's official channel(s):\nhttps:/
@@ -1062,7 +1107,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1544@eurovisioncalendar
 SUMMARY:🇸🇪 Sweden | Melodifestivalen Heat 3
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270220T190000Z
 DTEND:20270220T190000Z
 DESCRIPTION:📺 Watch through the broadcaster's official channel(s):\nhttps:/
@@ -1092,7 +1137,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1526@eurovisioncalendar
 SUMMARY:🇮🇹 Italy | Sanremo Final
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270220T200000Z
 DTEND:20270220T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -1121,7 +1166,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1552@eurovisioncalendar
 SUMMARY:🇱🇹 Lithuania | Eurovizija.LT 2027 (FINAL)
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270220T200000Z
 DTEND:20270220T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -1152,7 +1197,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1545@eurovisioncalendar
 SUMMARY:🇸🇪 Sweden | Melodifestivalen Heat 4
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270227T190000Z
 DTEND:20270227T190000Z
 DESCRIPTION:📺 Watch through the broadcaster's official channel(s):\nhttps:/
@@ -1182,7 +1227,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1546@eurovisioncalendar
 SUMMARY:🇸🇪 Sweden | Melodifestivalen Heat 5
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270306T190000Z
 DTEND:20270306T190000Z
 DESCRIPTION:📺 Watch through the broadcaster's official channel(s):\nhttps:/
@@ -1212,7 +1257,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1570@eurovisioncalendar
 SUMMARY:🇵🇹 Portugal | Festival da Canção 2027 (FINAL)
-DTSTAMP:20261202T211432Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270306T200000Z
 DTEND:20270306T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -1244,7 +1289,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1536@eurovisioncalendar
 SUMMARY:🇸🇲 San Marino | San Marino Song Contest 2027 (FINAL)
-DTSTAMP:20261202T211433Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270306T200000Z
 DTEND:20270306T200000Z
 DESCRIPTION:⚠️ WARNING: This event's start time is unknown!\n\n📺 Watch throu
@@ -1268,7 +1313,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1539@eurovisioncalendar
 SUMMARY:🇸🇪 Sweden | Melodifestivalen 2027 (FINAL)
-DTSTAMP:20261202T211433Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270313T190000Z
 DTEND:20270313T190000Z
 DESCRIPTION:📺 Watch through the broadcaster's official channel(s):\nhttps:/
@@ -1297,7 +1342,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1518@eurovisioncalendar
 SUMMARY:Eurovision Song Contest 2027 Semi-final 1
-DTSTAMP:20261202T211433Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270511T190000Z
 DTEND:20270511T190000Z
 DESCRIPTION:ℹ️ More info about this show: https://eurovisionworld.com/eurovi
@@ -1315,7 +1360,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1519@eurovisioncalendar
 SUMMARY:Eurovision Song Contest 2027 Semi-final 2
-DTSTAMP:20261202T211433Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270513T190000Z
 DTEND:20270513T190000Z
 DESCRIPTION:ℹ️ More info about this show: https://eurovisionworld.com/eurovi
@@ -1333,7 +1378,7 @@ END:VEVENT
 BEGIN:VEVENT
 UID:1520@eurovisioncalendar
 SUMMARY:Eurovision Song Contest 2027 Grand Final
-DTSTAMP:20261202T211433Z
+DTSTAMP:20261204T004924Z
 DTSTART:20270515T190000Z
 DTEND:20270515T190000Z
 DESCRIPTION:ℹ️ More info about this show: https://eurovisionworld.com/eurovi
